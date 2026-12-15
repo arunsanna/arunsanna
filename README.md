@@ -109,6 +109,7 @@ Full publication index on [Google Scholar](https://scholar.google.com/citations?
 - **IREX CSP 2027 Selection Committee** — Evaluations completed Dec 13, 2026
 - **BIG Innovation Awards Judge** — 10 nominations scored, completed Dec 14, 2026
 - **WWW 2027 (The Web Conference)** — Reviewer (accepted Nov 17, 2026)
+- **ACM** — Certified Reviewer
 - **OWASP** — AIBOM Working-Group Contributor
 
 ---
