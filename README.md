@@ -95,6 +95,7 @@ Full publication index on [Google Scholar](https://scholar.google.com/citations?
 | **Cloud Architecture** | Microsoft Certified: Azure Solutions Architect Expert | Microsoft |
 | **Cloud Operations** | Microsoft Certified: Azure Administrator Associate | Microsoft |
 | **Cloud Architecture** | Google Cloud Professional Cloud Architect | Google Cloud |
+| **Machine Learning** | Google Cloud Professional Machine Learning Engineer *(earned Dec 18, 2026)* | Google Cloud |
 | **AI Architecture** | Claude Certified Architect – Professional | Anthropic |
 | **AI Infrastructure** | NVIDIA Certified AI Infrastructure & Operations | NVIDIA |
 | **Kubernetes** | Certified Kubernetes Administrator (CKA) | CNCF |
