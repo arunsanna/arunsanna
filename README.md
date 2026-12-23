@@ -101,7 +101,6 @@ Full publication index on [Google Scholar](https://scholar.google.com/citations?
 | **AI Architecture** | Claude Certified Architect – Professional | Anthropic |
 | **AI Infrastructure** | NVIDIA-Certified Associate: AI Infrastructure and Operations | NVIDIA |
 | **Kubernetes** | Certified Kubernetes Administrator (CKA) | CNCF |
-| **Data & AI Platforms** | Palantir Certified Foundry Expert | Palantir |
 
 ---
 
