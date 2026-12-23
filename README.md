@@ -99,7 +99,7 @@ Full publication index on [Google Scholar](https://scholar.google.com/citations?
 | **Cloud Architecture** | Google Cloud Professional Cloud Architect | Google Cloud |
 | **Machine Learning** | Google Cloud Professional Machine Learning Engineer *(earned Dec 18, 2026)* | Google Cloud |
 | **AI Architecture** | Claude Certified Architect – Professional | Anthropic |
-| **AI Infrastructure** | NVIDIA Certified AI Infrastructure & Operations | NVIDIA |
+| **AI Infrastructure** | NVIDIA-Certified Associate: AI Infrastructure and Operations | NVIDIA |
 | **Kubernetes** | Certified Kubernetes Administrator (CKA) | CNCF |
 | **Data & AI Platforms** | Palantir Certified Foundry Expert | Palantir |
 
