@@ -16,6 +16,7 @@ I build and secure production AI systems, agentic applications, and multi-cloud 
 
 - **Lead Architect** supporting **U.S. Air Force Platform One (DoD)**
 - **Lead Security Engineer & AI Product Developer** on **CMS and FDA** programs
+  - Technical lead on the winning proposal for CMS's Hybrid Cloud Product Engineering & Operations contract, worth up to $43.9M over five years, selected from five offers.
 - **AI Lead Architect** at the **Department of Labor**
 - **AI & Cloud Security Researcher** — published at **IEEE ACSAC 2026** and **IEEE CLOUD 2026**, technical author, and advisor helping agencies and private-sector organizations ship secure agentic systems
 
