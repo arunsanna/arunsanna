@@ -94,6 +94,8 @@ Full publication index on [Google Scholar](https://scholar.google.com/citations?
 | **Cloud Operations** | AWS Certified CloudOps Engineer – Associate | Amazon Web Services |
 | **Cloud Architecture** | Microsoft Certified: Azure Solutions Architect Expert | Microsoft |
 | **Cloud Operations** | Microsoft Certified: Azure Administrator Associate | Microsoft |
+| **AI Agents** | Microsoft Certified: AI Agent Builder Associate | Microsoft |
+| **Cloud & AI Security** | Microsoft Certified: Cloud and AI Security Engineer Associate | Microsoft |
 | **Cloud Architecture** | Google Cloud Professional Cloud Architect | Google Cloud |
 | **Machine Learning** | Google Cloud Professional Machine Learning Engineer *(earned Dec 18, 2026)* | Google Cloud |
 | **AI Architecture** | Claude Certified Architect – Professional | Anthropic |
@@ -106,6 +108,7 @@ Full publication index on [Google Scholar](https://scholar.google.com/citations?
 ## Memberships, Judging & Peer Service
 
 - **IEEE Senior Member**
+- **IEEE Admission and Advancement Committee** — Senior Member elevation panel reviewer (Nov 2026)
 - **IASA Global — Chief Architect Forum** — Member
 - **IREX CSP 2027 Selection Committee** — Evaluations completed Dec 13, 2026
 - **BIG Innovation Awards Judge** — 10 nominations scored, completed Dec 14, 2026
